@@ -1,3 +1,5 @@
+'use client';
+
 import React from 'react';
 import Link from 'next/link';
 
@@ -10,16 +12,16 @@ export default function StockPage() {
           <h1 className="text-xl font-bold text-slate-900 dark:text-white leading-tight">Inventory</h1>
           <div className="flex items-center gap-3">
             <button className="p-2 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 transition-colors">
-              <span className="material-symbols-outlined text-slate-600 dark:text-slate-300">sort</span>
+              <span className="material-icons-outlined text-slate-600 dark:text-slate-300">sort</span>
             </button>
           </div>
         </div>
         
         {/* Search Bar */}
         <div className="relative mb-4">
-          <span className="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xl">search</span>
+          <span className="material-icons-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-xl">search</span>
           <input 
-            className="w-full bg-white dark:bg-surface-dark border border-slate-200 dark:border-slate-800 rounded-xl pl-11 pr-4 py-2.5 text-sm focus:ring-primary focus:border-primary transition-all" 
+            className="w-full bg-white dark:bg-surface-dark border-slate-200 dark:border-slate-800 rounded-xl pl-11 pr-4 py-2.5 text-sm focus:ring-primary focus:border-primary transition-all dark:text-white" 
             placeholder="Search stock by name or SKU..." 
             type="text"
           />
@@ -37,11 +39,11 @@ export default function StockPage() {
 
       {/* Main Content */}
       <main className="px-5 py-4 space-y-3">
-        {/* Stock Item 1 */}
-        <div className="bg-white dark:bg-surface-dark p-3 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800 flex gap-4 items-center group">
+        {/* Item 1 */}
+        <div className="bg-white dark:bg-surface-dark p-3 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800 flex gap-4 items-center group hover:border-primary/30 transition-colors">
           <div className="w-20 h-20 rounded-xl overflow-hidden bg-slate-100 dark:bg-slate-800 shrink-0">
             <img 
-              alt="Milk" 
+              alt="Organic Milk" 
               className="w-full h-full object-cover" 
               src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlINFAl9G_errzPy8uDiFCrI9OVsexmThiXCuUlQHmncvbci-HTEVPTVjeam4El1ffk0wzsJ4NMsp5J5VpeeS2h41uP-c9vSlKxRNQGS6qF5S32WCkJq5tgKnbMFxvkmIQdIZyjBjxdW1bYNbAhMircAlahNkOSI0N8IeAChFP4G5fGD_pAbSLYhNisxZb89nKRktJbcgQ9u_MF5hZi24OcZIEAM88PBN00D1PgDAjRpoOjPAotTdASlJMwiRVEI3ObjGHFtz1j6ku"
             />
@@ -69,9 +71,9 @@ export default function StockPage() {
           </div>
         </div>
 
-        {/* Stock Item 2 (Low Stock) */}
-        <div className="bg-white dark:bg-surface-dark p-3 rounded-2xl shadow-sm border border-red-100 dark:border-red-900/30 flex gap-4 items-center relative overflow-hidden">
-          <div className="absolute top-0 right-0 px-2 py-0.5 bg-red-500 text-[8px] font-bold text-white rounded-bl-lg">LOW STOCK</div>
+        {/* Item 2 (Low Stock) */}
+        <div className="bg-white dark:bg-surface-dark p-3 rounded-2xl shadow-sm border border-red-100 dark:border-red-900/30 flex gap-4 items-center relative overflow-hidden group hover:border-red-500/50 transition-colors">
+          <div className="absolute top-0 right-0 px-2 py-0.5 bg-red-500 text-[8px] font-bold text-white rounded-bl-lg uppercase tracking-tighter">Low Stock</div>
           <div className="w-20 h-20 rounded-xl overflow-hidden bg-slate-100 dark:bg-slate-800 shrink-0">
             <img 
               alt="Avocado" 
@@ -102,11 +104,11 @@ export default function StockPage() {
           </div>
         </div>
 
-        {/* Stock Item 3 */}
-        <div className="bg-white dark:bg-surface-dark p-3 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800 flex gap-4 items-center">
+        {/* Item 3 */}
+        <div className="bg-white dark:bg-surface-dark p-3 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800 flex gap-4 items-center group hover:border-primary/30 transition-colors">
           <div className="w-20 h-20 rounded-xl overflow-hidden bg-slate-100 dark:bg-slate-800 shrink-0">
             <img 
-              alt="Bread" 
+              alt="Whole Wheat Bread" 
               className="w-full h-full object-cover" 
               src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlINFAl9G_errzPy8uDiFCrI9OVsexmThiXCuUlQHmncvbci-HTEVPTVjeam4El1ffk0wzsJ4NMsp5J5VpeeS2h41uP-c9vSlKxRNQGS6qF5S32WCkJq5tgKnbMFxvkmIQdIZyjBjxdW1bYNbAhMircAlahNkOSI0N8IeAChFP4G5fGD_pAbSLYhNisxZb89nKRktJbcgQ9u_MF5hZi24OcZIEAM88PBN00D1PgDAjRpoOjPAotTdASlJMwiRVEI3ObjGHFtz1j6ku"
             />
@@ -134,11 +136,11 @@ export default function StockPage() {
           </div>
         </div>
 
-        {/* Stock Item 4 */}
-        <div className="bg-white dark:bg-surface-dark p-3 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800 flex gap-4 items-center">
+        {/* Item 4 */}
+        <div className="bg-white dark:bg-surface-dark p-3 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800 flex gap-4 items-center group hover:border-primary/30 transition-colors">
           <div className="w-20 h-20 rounded-xl overflow-hidden bg-slate-100 dark:bg-slate-800 shrink-0">
             <img 
-              alt="Yogurt" 
+              alt="Greek Yogurt" 
               className="w-full h-full object-cover" 
               src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlINFAl9G_errzPy8uDiFCrI9OVsexmThiXCuUlQHmncvbci-HTEVPTVjeam4El1ffk0wzsJ4NMsp5J5VpeeS2h41uP-c9vSlKxRNQGS6qF5S32WCkJq5tgKnbMFxvkmIQdIZyjBjxdW1bYNbAhMircAlahNkOSI0N8IeAChFP4G5fGD_pAbSLYhNisxZb89nKRktJbcgQ9u_MF5hZi24OcZIEAM88PBN00D1PgDAjRpoOjPAotTdASlJMwiRVEI3ObjGHFtz1j6ku"
             />
@@ -166,11 +168,11 @@ export default function StockPage() {
           </div>
         </div>
 
-        {/* Stock Item 5 (Out of Stock) */}
-        <div className="bg-white dark:bg-surface-dark p-3 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800 flex gap-4 items-center opacity-70">
+        {/* Item 5 (Out of Stock) */}
+        <div className="bg-white dark:bg-surface-dark p-3 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-800 flex gap-4 items-center opacity-70 group hover:border-slate-400 transition-colors">
           <div className="w-20 h-20 rounded-xl overflow-hidden bg-slate-100 dark:bg-slate-800 shrink-0 grayscale">
             <img 
-              alt="Eggs" 
+              alt="Brown Eggs" 
               className="w-full h-full object-cover" 
               src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlINFAl9G_errzPy8uDiFCrI9OVsexmThiXCuUlQHmncvbci-HTEVPTVjeam4El1ffk0wzsJ4NMsp5J5VpeeS2h41uP-c9vSlKxRNQGS6qF5S32WCkJq5tgKnbMFxvkmIQdIZyjBjxdW1bYNbAhMircAlahNkOSI0N8IeAChFP4G5fGD_pAbSLYhNisxZb89nKRktJbcgQ9u_MF5hZi24OcZIEAM88PBN00D1PgDAjRpoOjPAotTdASlJMwiRVEI3ObjGHFtz1j6ku"
             />
@@ -188,7 +190,7 @@ export default function StockPage() {
             <div className="flex items-end justify-between mt-2">
               <div>
                 <p className="text-xs text-slate-500 dark:text-slate-400">Stock</p>
-                <p className="text-sm font-bold text-slate-400">0 units</p>
+                <p className="text-sm font-bold text-slate-400 uppercase tracking-tighter">Out of Stock</p>
               </div>
               <div className="text-right">
                 <p className="text-xs text-slate-500 dark:text-slate-400">Price</p>
@@ -202,16 +204,19 @@ export default function StockPage() {
       </main>
 
       {/* Floating Add Button */}
-      <button className="fixed right-6 bottom-24 w-14 h-14 bg-primary text-white rounded-full shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all z-40">
-        <span className="material-symbols-outlined text-3xl">add</span>
-      </button>
+      <Link 
+        href="/stock/add"
+        className="fixed right-6 bottom-24 w-14 h-14 bg-primary text-white rounded-full shadow-2xl flex items-center justify-center hover:scale-110 active:scale-95 transition-all z-40"
+      >
+        <span className="material-icons-round text-3xl">add</span>
+      </Link>
 
       {/* Bottom Navigation Bar */}
       <nav className="fixed bottom-0 left-0 right-0 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-lg border-t border-slate-200 dark:border-slate-800 pb-safe pt-2 px-6 z-50">
         <div className="flex items-center justify-between max-w-lg mx-auto">
           {/* Home */}
           <Link href="/home" className="flex flex-col items-center gap-1 p-2 w-16 group text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 transition-colors">
-            <span className="material-symbols-outlined text-2xl group-hover:scale-110 transition-transform">dashboard</span>
+            <span className="material-icons-outlined text-2xl group-hover:scale-110 transition-transform">dashboard</span>
             <span className="text-[10px] font-medium">Home</span>
           </Link>
           {/* Stock (Active) */}
@@ -222,17 +227,17 @@ export default function StockPage() {
           {/* Scan */}
           <div className="relative -top-6">
             <button className="flex items-center justify-center w-14 h-14 rounded-full bg-primary text-white shadow-lg shadow-primary/40 hover:bg-primary/90 active:scale-95 transition-all ring-4 ring-background-light dark:ring-background-dark">
-              <span className="material-symbols-outlined text-2xl">qr_code_scanner</span>
+              <span className="material-icons-round text-2xl">qr_code_scanner</span>
             </button>
           </div>
           {/* Staff */}
           <Link href="/staff" className="flex flex-col items-center gap-1 p-2 w-16 group text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 transition-colors">
-            <span className="material-symbols-outlined text-2xl group-hover:scale-110 transition-transform">people</span>
+            <span className="material-icons-outlined text-2xl group-hover:scale-110 transition-transform">people</span>
             <span className="text-[10px] font-medium">Staff</span>
           </Link>
           {/* Settings */}
           <Link href="/settings" className="flex flex-col items-center gap-1 p-2 w-16 group text-slate-400 hover:text-slate-600 dark:hover:text-slate-300 transition-colors">
-            <span className="material-symbols-outlined text-2xl group-hover:scale-110 transition-transform">settings</span>
+            <span className="material-icons-outlined text-2xl group-hover:scale-110 transition-transform">settings</span>
             <span className="text-[10px] font-medium">Settings</span>
           </Link>
         </div>
